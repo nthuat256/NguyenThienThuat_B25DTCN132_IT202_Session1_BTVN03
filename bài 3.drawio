@@ -1,0 +1,31 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="ERD Loan System" id="xLQz3T0VVs2coUjXKQq-">
+    <mxGraphModel dx="985" dy="543" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="69Uq0ny-MlK-23E442hL-1" parent="1" style="shape=rectangle;whiteSpace=wrap;html=1;" value="STUDENTS&#xa;_StudentID_&#xa;Fullname" vertex="1">
+          <mxGeometry height="100" width="180" x="260" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="69Uq0ny-MlK-23E442hL-2" parent="1" style="shape=rectangle;whiteSpace=wrap;html=1;" value="LOAN_CARDS&#xa;_LoanCardID_&#xa;BorrowDate&#xa;DueDate" vertex="1">
+          <mxGeometry height="120" width="200" x="510" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="69Uq0ny-MlK-23E442hL-3" parent="1" style="shape=rectangle;whiteSpace=wrap;html=1;" value="BOOKS&#xa;_BookID_&#xa;Title" vertex="1">
+          <mxGeometry height="100" width="180" x="810" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="69Uq0ny-MlK-23E442hL-4" parent="1" style="shape=rectangle;whiteSpace=wrap;html=1;" value="LOAN_DETAILS&#xa;_LoanCardID_&#xa;_BookID_&#xa;STATUS" vertex="1">
+          <mxGeometry height="120" width="200" x="610" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="69Uq0ny-MlK-23E442hL-5" edge="1" parent="1" source="69Uq0ny-MlK-23E442hL-1" style="endArrow=classic;endFill=1;" target="69Uq0ny-MlK-23E442hL-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="69Uq0ny-MlK-23E442hL-6" edge="1" parent="1" source="69Uq0ny-MlK-23E442hL-2" style="endArrow=classic;startArrow=none;startFill=0;endFill=1;" target="69Uq0ny-MlK-23E442hL-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="69Uq0ny-MlK-23E442hL-7" edge="1" parent="1" source="69Uq0ny-MlK-23E442hL-3" style="endArrow=none;startArrow=classic;startFill=1;" target="69Uq0ny-MlK-23E442hL-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
